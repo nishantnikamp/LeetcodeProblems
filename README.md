@@ -61,6 +61,7 @@ DSA
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/1491-average-salary-excluding-the-minimum-and-maximum-salary/) | Easy |
 | [1563-stone-game-v](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/1563-stone-game-v/) | Hard |
 | [1872-stone-game-viii](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/1872-stone-game-viii/) | Hard |
+| [1992-find-all-groups-of-farmland](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2029-stone-game-ix](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/2029-stone-game-ix/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -182,6 +183,7 @@ DSA
 | [0240-search-a-2d-matrix-ii](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0994-rotting-oranges](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0994-rotting-oranges/) | Medium |
 | [1260-shift-2d-grid](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/1260-shift-2d-grid/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -198,6 +200,7 @@ DSA
 | [0100-same-tree](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0100-same-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0994-rotting-oranges](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0994-rotting-oranges/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -453,6 +456,7 @@ DSA
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0100-same-tree/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
