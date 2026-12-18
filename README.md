@@ -523,4 +523,5 @@ DSA
 | [0182-duplicate-emails](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0183-customers-who-never-order/) | Easy |
 | [0577-employee-bonus](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0577-employee-bonus/) | Easy |
+| [0586-customer-placing-the-largest-number-of-orders](https://github.com/nishantnikamp/LeetcodeProblems/tree/main/0586-customer-placing-the-largest-number-of-orders/) | Easy |
 <!---LeetCode Topics End-->
